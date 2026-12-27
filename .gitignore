@@ -1,0 +1,46 @@
+# Байт-код и кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Сборка и дистрибутивы
+build/
+dist/
+*.egg
+pip-wheel-metadata/
+
+# Секреты и локальные конфиги
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# Тесты, линтеры и проверка типов
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Логи и БД для разработки
+*.log
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE и ОС (лучше выносить в глобальный gitignore)
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
